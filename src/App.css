@@ -331,38 +331,6 @@
   margin: 0;
 }
 
-.register-shell {
-  background: #dbeafe;
-}
-
-.register-card {
-  border: 1px solid #bfdbfe;
-  box-shadow: 0 16px 36px rgba(37, 99, 235, 0.18);
-}
-
-.register-card h1 {
-  color: #1d4ed8;
-}
-
-.register-card input,
-.register-card select {
-  border-color: #93c5fd;
-}
-
-.register-card input:focus,
-.register-card select:focus {
-  border-color: #2563eb;
-  outline: 3px solid rgba(37, 99, 235, 0.16);
-}
-
-.register-card .auth-btn {
-  background: #2563eb;
-}
-
-.register-card .auth-btn:hover {
-  background: #1d4ed8;
-}
-
 .auth-card p {
   margin: 0;
   color: #4b5563;
