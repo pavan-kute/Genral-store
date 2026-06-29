@@ -24,8 +24,8 @@ function RegisterPage({ onSubmit, onSignIn }) {
   }
 
   return (
-    <main className="auth-shell">
-      <form className="auth-card" onSubmit={handleSubmit}>
+    <main className="auth-shell register-shell">
+      <form className="auth-card register-card" onSubmit={handleSubmit}>
         <h1>Create your account</h1>
         <p>Register a separate Seller or Client login.</p>
 
